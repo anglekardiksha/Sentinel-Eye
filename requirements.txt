@@ -4,3 +4,6 @@ flask-cors
 gunicorn
 numpy
 opencv-python-headless
+psycopg[binary]
+tzdata
+firebase-admin

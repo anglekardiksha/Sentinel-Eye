@@ -903,9 +903,16 @@ function Dashboard() {
                       : "No threat detected — area appears safe"}
                   </div>
 
+                  {result.summary && (
+                    <div className="bannerDetail">
+                      <strong>Incident Summary:</strong> {result.summary}
+                    </div>
+                  )}
+                  </div>
+
                 </div>
 
-              </div>
+            
             )}
 
           {/* ERROR */}
